@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌐 JavaScript Interactive Playground</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🚀 JavaScript Interactive Playground</h1>
+    <nav>
+      <a href="#basics">Basics</a>
+      <a href="#functions">Functions</a>
+      <a href="#loops">Loops</a>
+      <a href="#dom">DOM</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Part 1: Basics -->
+    <section id="basics" class="card">
+      <h2>🎯 Part 1: Basics</h2>
+      <p>Enter your name and age to see conditional greetings:</p>
+      <input type="text" id="nameInput" placeholder="Your Name">
+      <input type="number" id="ageInput" placeholder="Your Age">
+      <button id="checkBasics">Check Greeting</button>
+      <p id="basicsOutput"></p>
+    </section>
+
+    <!-- Part 2: Functions -->
+    <section id="functions" class="card">
+      <h2>❤️ Part 2: Functions</h2>
+      <p>Mini Calculator:</p>
+      <input type="number" id="num1" placeholder="Number 1">
+      <input type="number" id="num2" placeholder="Number 2">
+      <button onclick="addNumbers()">➕ Add</button>
+      <button onclick="multiplyNumbers()">✖ Multiply</button>
+      <p id="calcOutput"></p>
+
+      <p>String Formatter:</p>
+      <input type="text" id="stringInput" placeholder="Enter a sentence">
+      <button onclick="formatString()">✨ Format</button>
+      <p id="stringOutput"></p>
+    </section>
+
+    <!-- Part 3: Loops -->
+    <section id="loops" class="card">
+      <h2>🔁 Part 3: Loops</h2>
+      <button id="showNumbers">Show Numbers 1–10</button>
+      <p id="numbersOutput"></p>
+
+      <button id="generateTable">Generate Multiplication Table (5)</button>
+      <ul id="tableOutput"></ul>
+    </section>
+
+    <!-- Part 4: DOM -->
+    <section id="dom" class="card">
+      <h2>🌐 Part 4: DOM</h2>
+
+      <!-- To-Do List -->
+      <div class="mini-card">
+        <h3>✅ To-Do List</h3>
+        <input type="text" id="todoInput" placeholder="Add task...">
+        <button id="addTodo">Add</button>
+        <ul id="todoList"></ul>
+      </div>
+
+      <!-- Random Quote -->
+      <div class="mini-card">
+        <h3>💡 Quote Generator</h3>
+        <button id="newQuote">New Quote</button>
+        <p id="quoteOutput">Click to get inspired!</p>
+      </div>
+
+      <!-- Countdown -->
+      <div class="mini-card">
+        <h3>⏳ Countdown Timer</h3>
+        <input type="number" id="countdownInput" placeholder="Seconds">
+        <button id="startCountdown">Start</button>
+        <p id="countdownDisplay"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 JavaScript Playground | Built with ❤️ by Kev</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
